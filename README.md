@@ -12,3 +12,7 @@ RAD is a custom-built Raspberry Pi Acoustic bird Detector that listens for birds
 | Audio | USB mic (not connected yet) |
 | OS | Raspberry Pi OS Lite 64-bit, on eMMC |
 | Software | BirdNET-Go, bare binary under systemd |
+
+## How it works (the plan)
+
+A USB microphone feeds the RAD node (Raspberry Pi CM4) continuous audio. When BirdNET-Go detects a bird call, a short audio clip is saved. The detections are also logged locally on the device in a small database. RAD can only hold a small number of audio clips due to the size of the onboard storage (eMMC). A server node on the homelab reaches out to RAD on a schedule and copies the new clips and detection data (from the local database). Once copied, the clips are deleted from the RAD device and the local database is trimmed every 30-60 days. The server adds the detection data to a larger database and stores the associated clips on a NAS. RAD never sends any data to the homelab on its own since it's isolated on its own network segment, and the firewall blocks it from reaching other devices. 
