@@ -43,3 +43,7 @@
 |   +--> clips stored on NAS|
 +---------------------------+
 ```
+
+---
+
+**Navigate:** [RAD Home](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main) | [README.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/README.md) | **design.md** |

@@ -16,3 +16,7 @@ RaspberryPi-Acoustic-Detector/
 ├── configs/            Config files (planned)
 └── scripts/            Custom scripts (planned)
 ```
+
+---
+
+**Navigate:** [RAD Home](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main) | **README.md** | [design.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/design.md) |
