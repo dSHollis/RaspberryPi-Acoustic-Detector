@@ -11,8 +11,7 @@ A USB microphone feeds the RAD node (Raspberry Pi CM4) continuous audio. When Bi
 ```text
 RaspberryPi-Acoustic-Detector/
 ├── README.md
-├── data_flow.md        Diagrams of how detections move from RAD to the homelab
-├── decisions.md        Key design decisions and why
+├── design.md           Design decisions, hardware, and data flow
 ├── runbooks/           Step-by-step procedures / builds
 ├── configs/            Config files
 └── scripts/            Custom scripts
