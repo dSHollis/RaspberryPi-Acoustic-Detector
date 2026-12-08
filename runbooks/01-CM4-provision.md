@@ -16,7 +16,7 @@
 
 Initial build up of the compute module (CM4), to include installing OS on eMMC, booting the OS, connecting with SSH, update OS, swap confirmed, and USB port mode configured for the microphone.
 
-## Required Items
+## My Hardware
 
 - Raspberry Pi CM4004016 (4 GB RAM, 16 GB eMMC, no wireless)
 - Waveshare CM4-NANO-B carrier board
