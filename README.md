@@ -19,4 +19,4 @@ RaspberryPi-Acoustic-Detector/
 
 ---
 
-**Navigate:** [RAD Home](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main) | **README.md** | [design.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/design.md) |
+**Navigate:** [RAD Home](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main) | **README.md** | [design.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/design.md) | [runbooks/01-CM4-provision](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/runbooks/01-CM4-provision.md)
