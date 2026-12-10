@@ -39,7 +39,7 @@ sudo rpiboot
 ## Phase 2: Flash the OS (Raspberry Pi Imager)
 
 5. From the laptop, open the Raspberry Pi Imager software, choose the OS: **Raspberry Pi OS Lite (64-bit)** and the storage: eMMC drive from Phase 1. 
-6. Additional Customisations are hostname, username + password, SSH on with password authentication, and locale and timezone
+6. Additional customizations are hostname, username + password, SSH on with password authentication, and locale and timezone
 >**NOTE:** I didn't select any Wi-Fi setting (no radio on my module)
 7. Write, and let Imager finish its verify pass.
 
@@ -102,4 +102,4 @@ sudo reboot
 
 ---
 
-**Navigate:** [RAD Home](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main) | [README.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/README.md) | [design.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/design.md) | **runbooks/01-CM4-provision** | [runbooks/02-birdnet-setup.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/runbooks/02-birdnet-setup.md)
+**Navigate:** [RAD Home](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main) | [README.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/README.md) | [design.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/design.md) | **runbooks/01-CM4-provision** | [runbooks/02-birdnet-setup](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/runbooks/02-birdnet-setup.md)
