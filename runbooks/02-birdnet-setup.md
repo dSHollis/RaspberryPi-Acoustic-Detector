@@ -300,9 +300,6 @@ ls -R /var/lib/birdnet-go/clips | grep -c "\.flac"                  # expecting 
 
 >**NOTES:** Additional things I verified, service survives a reboot and a power pull with no manual steps, detections in the database and FLAC clips on disk, web UI loads at `http://detector.local:8080` from the home network, and I ran a 24-hour soak (no restarts, `systemctl show birdnet-go -p NRestarts` = 0 and throttled=0x0).
 
->**NOTE:** Lastly, copied and removed the personal configs (no coordinates, no tokens) and added it to my [configs/](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main/configs).
-
-
 
 ---
 
