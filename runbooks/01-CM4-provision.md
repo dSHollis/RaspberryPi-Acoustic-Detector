@@ -102,4 +102,4 @@ sudo reboot
 
 ---
 
-**Navigate:** [RAD Home](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main) | [README.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/README.md) | [design.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/design.md) | **runbooks/01-CM4-provision**
+**Navigate:** [RAD Home](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/tree/main) | [README.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/README.md) | [design.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/design.md) | **runbooks/01-CM4-provision** | [runbooks/02-birdnet-setup.md](https://github.com/dSHollis/RaspberryPi-Acoustic-Detector/blob/main/runbooks/02-birdnet-setup.md)
