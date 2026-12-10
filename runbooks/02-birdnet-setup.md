@@ -52,7 +52,7 @@ sudo apt install -y alsa-utils sqlite3
 
 4. Plug in USB-A mic and list the device
 
->**NOTES:** we're looking for the name and device ("card 2: Device [USB Audio Device]")
+>**NOTES:** we're looking for the card number and device name ("card 0: Microphone [UAC 1.0 Microphone]")
 
 ```bash
 arecord -l
@@ -63,7 +63,7 @@ arecord -l
 ```bash
 arecord -D plughw:0,0 -f S16_LE -r 48000 -c 1 -d 5 -V mono /tmp/test.wav
 ```
->**NOTE:** My results from the `arecord -l` were "card 0: Microphone [UAC 1.0 Microphone], device 0: USB Audio [USB Audio]" so i used 0 for card and 0 for the device in `plughw:0,0`. Also if the meter barely moves or hits 100% on your test, adjust with `alsamixer -c 0` (again 0 for the card number).
+>**NOTE:** My results from the `arecord -l` were "card 0: Microphone [UAC 1.0 Microphone], device 0: USB Audio [USB Audio]" so I used 0 for card and 0 for the device in `plughw:0,0`. Also if the meter barely moves or hits 100% on your test, adjust with `alsamixer -c 0` (again 0 for the card number).
 
 6. Delete the test if successful
 
@@ -262,7 +262,7 @@ sudo reboot
 ## Phase 5: Testing & verify
 
 19. Test the whole system.
->**NOTE:** `birdnet-go benchmark` measures how long the CM4 takes to analyze one 3-sec chunk of audio. It uses a standard engine and an ARM-optimized libary.
+>**NOTE:** `birdnet-go benchmark` measures how long the CM4 takes to analyze one 3-sec chunk of audio. It uses a standard engine and an ARM-optimized library.
 ```bash
 sudo systemctl stop birdnet-go && birdnet-go benchmark      # inference speed check
 sudo systemctl start birdnet-go
